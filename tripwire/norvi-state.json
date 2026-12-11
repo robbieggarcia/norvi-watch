@@ -39,7 +39,7 @@
  "kept_alive": "2026-11-28T18:25:02+00:00",
  "last_alarm": "2026-11-11T05:01:40+00:00",
  "summary": {
-  "backend": "ok",
+  "backend": "paused until 2027-01-31",
   "site": {
    "attention": [],
    "http_to_https": true,

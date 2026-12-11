@@ -37,7 +37,8 @@ HEALTH = "https://app.heynorvi.com/healthz"
 FIRE_URL = "https://api.anthropic.com/v1/claude_code/routines/{}/fire"
 DATE_WARN_DAYS = 30
 REMIND_HOURS = 6
-BACKEND_PAUSED_UNTIL = dt.date(2026, 12, 1)  # a known pause: until then a backend that stops alarms once, not every 6 hours
+BACKEND_PAUSED_UNTIL = dt.date(2027, 1, 31)  # a known pause: until then a backend that stops alarms once, not every 6 hours.
+# Render is unpaid since Nov 2026 (COLDSTART-NOW.md step 8, optional); set this back to a past date the day Robbie pays it.
 KEEP_ALIVE_DAYS = 25  # GitHub turns off schedules in a public repo after 60 days without a commit
 
 
