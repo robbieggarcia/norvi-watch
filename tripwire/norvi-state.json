@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-11-28T18:25:02+00:00",
+ "checked_at": "2026-12-11T23:57:57+00:00",
  "good": {
-  "backend": "ok",
+  "backend": "paused until 2027-01-31",
   "site": {
    "attention": [],
    "http_to_https": true,
